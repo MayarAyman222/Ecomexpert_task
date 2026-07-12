@@ -1,0 +1,39 @@
+{
+  "name": "security-bundle-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/dev.js",
+    "start:react": "react-scripts start",
+    "api": "node scripts/api-server.js",
+    "build": "react-scripts build",
+    "preview": "node scripts/serve.js"
+  },
+  "proxy": "http://127.0.0.1:4175",
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {},
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

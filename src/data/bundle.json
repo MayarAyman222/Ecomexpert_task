@@ -1,0 +1,231 @@
+{
+  "currency": "USD",
+  "storageKey": "security-bundle-builder:saved-system",
+  "reviewDescription": "Review your personalized protection system designed to keep what matters most safe.",
+  "steps": [
+    {
+      "id": "cameras",
+      "eyebrow": "STEP 1 OF 4",
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "nextLabel": "Next: Choose your plan",
+      "productIds": [
+        "wyze-cam-v4",
+        "wyze-cam-pan-v3",
+        "wyze-cam-floodlight-v2",
+        "wyze-duo-cam-doorbell",
+        "wyze-battery-cam-pro"
+      ]
+    },
+    {
+      "id": "plan",
+      "eyebrow": "STEP 2 OF 4",
+      "title": "Choose your plan",
+      "icon": "shield",
+      "nextLabel": "Next: Choose your sensors",
+      "productIds": ["cam-unlimited", "cam-plus"]
+    },
+    {
+      "id": "sensors",
+      "eyebrow": "STEP 3 OF 4",
+      "title": "Choose your sensors",
+      "icon": "radar",
+      "nextLabel": "Next: Add extra protection",
+      "productIds": ["wyze-sense-motion-sensor", "wyze-sense-hub", "wyze-entry-sensor"]
+    },
+    {
+      "id": "protection",
+      "eyebrow": "STEP 4 OF 4",
+      "title": "Add extra protection",
+      "icon": "lock",
+      "nextLabel": "Review your system",
+      "productIds": ["wyze-microsd-card", "wyze-siren", "wyze-keypad"]
+    }
+  ],
+  "reviewGroups": [
+    { "id": "cameras", "title": "Cameras" },
+    { "id": "sensors", "title": "Sensors" },
+    { "id": "protection", "title": "Accessories" },
+    { "id": "plan", "title": "Plan" }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "categoryId": "cameras",
+      "title": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "learnMoreUrl": "#wyze-cam-v4",
+      "badge": "Save 22%",
+      "image": "/assets/outdoor-camera.svg",
+      "compareAt": 35.98,
+      "price": 27.98,
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#f8f8f3" },
+        { "id": "gray", "label": "Gray", "swatch": "#9ba1a6" },
+        { "id": "black", "label": "Black", "swatch": "#19191d" }
+      ]
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "categoryId": "cameras",
+      "title": "Wyze Cam Pan v3",
+      "description": "360 degree pan and 180 degree tilt security camera.",
+      "learnMoreUrl": "#wyze-cam-pan-v3",
+      "badge": "Save 26%",
+      "image": "/assets/indoor-camera.svg",
+      "compareAt": 33.99,
+      "price": 24.99,
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#f8f8f3" },
+        { "id": "black", "label": "Black", "swatch": "#19191d" }
+      ]
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "categoryId": "cameras",
+      "title": "Wyze Cam Floodlight v2",
+      "description": "A floodlight camera with two powerful motion-triggered lights.",
+      "learnMoreUrl": "#wyze-cam-floodlight-v2",
+      "badge": "Save 33%",
+      "image": "/assets/floodlight.svg",
+      "compareAt": 89.98,
+      "price": 59.98,
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#f8f8f3" },
+        { "id": "black", "label": "Black", "swatch": "#19191d" }
+      ]
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "categoryId": "cameras",
+      "title": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the package protection.",
+      "learnMoreUrl": "#wyze-duo-cam-doorbell",
+      "image": "/assets/doorbell.svg",
+      "compareAt": 69.98,
+      "price": 69.98
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "categoryId": "cameras",
+      "title": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere with wire-free HD coverage.",
+      "learnMoreUrl": "#wyze-battery-cam-pro",
+      "image": "/assets/battery-cam.svg",
+      "compareAt": 89.98,
+      "price": 89.98,
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#f8f8f3" },
+        { "id": "black", "label": "Black", "swatch": "#19191d" }
+      ]
+    },
+    {
+      "id": "cam-unlimited",
+      "categoryId": "plan",
+      "title": "Cam Unlimited",
+      "description": "Unlimited cameras with cloud video history and smart alerts.",
+      "learnMoreUrl": "#cam-unlimited",
+      "badge": "Best value",
+      "image": "/assets/monitoring.svg",
+      "compareAt": 17.99,
+      "price": 17.99,
+      "billingLabel": "mo"
+    },
+    {
+      "id": "cam-plus",
+      "categoryId": "plan",
+      "title": "Cam Plus",
+      "description": "Smart alerts and cloud video history for one camera.",
+      "learnMoreUrl": "#cam-plus",
+      "image": "/assets/self-monitoring.svg",
+      "compareAt": 2.99,
+      "price": 2.99,
+      "billingLabel": "mo"
+    },
+    {
+      "id": "wyze-sense-motion-sensor",
+      "categoryId": "sensors",
+      "title": "Wyze Sense Motion Sensor",
+      "description": "Detects unexpected movement across high-traffic rooms.",
+      "learnMoreUrl": "#wyze-sense-motion-sensor",
+      "image": "/assets/motion-sensor.svg",
+      "compareAt": 29.99,
+      "price": 24.99
+    },
+    {
+      "id": "wyze-sense-hub",
+      "categoryId": "sensors",
+      "title": "Wyze Sense Hub (Required)",
+      "description": "Connects Wyze sensors and keeps your system online.",
+      "learnMoreUrl": "#wyze-sense-hub",
+      "image": "/assets/hub.svg",
+      "compareAt": 29.98,
+      "price": 0,
+      "priceLabel": "FREE"
+    },
+    {
+      "id": "wyze-entry-sensor",
+      "categoryId": "sensors",
+      "title": "Wyze Entry Sensor",
+      "description": "Protect doors and windows with open-close alerts.",
+      "learnMoreUrl": "#wyze-entry-sensor",
+      "image": "/assets/entry-sensor.svg",
+      "compareAt": 23.98,
+      "price": 19.98
+    },
+    {
+      "id": "wyze-microsd-card",
+      "categoryId": "protection",
+      "title": "Wyze MicroSD Card 256GB",
+      "description": "Local continuous recording for compatible Wyze cameras.",
+      "learnMoreUrl": "#wyze-microsd-card",
+      "image": "/assets/microsd-card.svg",
+      "compareAt": 20.98,
+      "price": 20.98
+    },
+    {
+      "id": "wyze-siren",
+      "categoryId": "protection",
+      "title": "Wyze Siren",
+      "description": "Adds a loud alarm to deter intruders fast.",
+      "learnMoreUrl": "#wyze-siren",
+      "image": "/assets/siren.svg",
+      "compareAt": 49.98,
+      "price": 39.98
+    },
+    {
+      "id": "wyze-keypad",
+      "categoryId": "protection",
+      "title": "Wyze Keypad",
+      "description": "Arm and disarm from another doorway or hallway.",
+      "learnMoreUrl": "#wyze-keypad",
+      "image": "/assets/keypad.svg",
+      "compareAt": 69.98,
+      "price": 59.98
+    }
+  ],
+  "initialConfiguration": {
+    "activeStepId": "cameras",
+    "activeVariants": {
+      "wyze-cam-v4": "white",
+      "wyze-cam-pan-v3": "white",
+      "wyze-cam-floodlight-v2": "white",
+      "wyze-battery-cam-pro": "white"
+    },
+    "quantities": {
+      "wyze-cam-v4": { "white": 1, "gray": 0, "black": 0 },
+      "wyze-cam-pan-v3": { "white": 2, "black": 0 },
+      "wyze-cam-floodlight-v2": { "white": 0, "black": 0 },
+      "wyze-duo-cam-doorbell": { "default": 0 },
+      "wyze-battery-cam-pro": { "white": 0, "black": 0 },
+      "cam-unlimited": { "default": 1 },
+      "cam-plus": { "default": 0 },
+      "wyze-sense-motion-sensor": { "default": 2 },
+      "wyze-sense-hub": { "default": 1 },
+      "wyze-entry-sensor": { "default": 0 },
+      "wyze-microsd-card": { "default": 2 },
+      "wyze-siren": { "default": 0 },
+      "wyze-keypad": { "default": 0 }
+    }
+  }
+}
